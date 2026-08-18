@@ -1,0 +1,6 @@
+{
+  "name": "MediTrack",
+  "description": "Smart Medicine Reminder & Community Sharing platform for patients, caregivers, and safe community medicine redistribution.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
